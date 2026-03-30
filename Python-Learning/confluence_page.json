@@ -1,0 +1,58 @@
+{
+  "id": "1099890689",
+  "type": "page",
+  "ari": "ari:cloud:confluence:54298808-5c18-4b94-8f69-246aef6348c5:page/1099890689",
+  "base64EncodedAri": "YXJpOmNsb3VkOmNvbmZsdWVuY2U6NTQyOTg4MDgtNWMxOC00Yjk0LThmNjktMjQ2YWVmNjM0OGM1OmNvbnRlbnQvMTA5OTg5MDY4OQ==",
+  "status": "current",
+  "title": "Order Pad: Cost Centre Selection and Approval Workflow for Expense Tracking",
+  "macroRenderedOutput": {},
+  "body": {
+    "storage": {
+      "value": "<h1 local-id=\"407742766fd1\">📝 Order Pad &ndash; Cost Centre Selection &amp; Approval Flow</h1><h2 local-id=\"739a2a8fb237\">Business Context</h2><p local-id=\"d65629baf876\">User wants to place an order using an assigned cost centre for company expense tracking and approval workflow.</p><p local-id=\"929349c34e83\">This ensures:</p><ul local-id=\"fd005246-0607-4bca-8641-d232f5413a6e\"><li local-id=\"e018c855-d2f0-4c1c-bab8-6f548c8a016f\"><p local-id=\"dc066c7acccb\">Proper budget control</p></li><li local-id=\"38ed04a6-38b9-4d64-8408-9f805cd02c0b\"><p local-id=\"54eb934d9e4f\">Department-wise spend tracking</p></li><li local-id=\"57c67bd9-ab29-4c14-ba39-8e57de8b230c\"><p local-id=\"ef1d3a4f39f5\">Approval routing based on cost centre</p></li></ul><hr local-id=\"90397e8a-2192-4f6b-92c5-1914ca676864\" /><h2 local-id=\"d92682a5b7ee\">Actors</h2><ul local-id=\"a86bdbf5-92a4-4c05-8987-92c935b824ee\"><li local-id=\"8aad5ab1-102f-47d3-a24f-b1883b74e462\"><p local-id=\"f388f2b2ed46\"><strong>Employee</strong> &ndash; Creates and submits order</p></li><li local-id=\"0a6bdaaa-1372-49b3-b6af-a1f7f7e62f3f\"><p local-id=\"34642646a8af\"><strong>Approver</strong> &ndash; Reviews and approves/rejects order</p></li><li local-id=\"96973486-bc05-4f70-aa3d-4a1c75d4cff4\"><p local-id=\"ba167453cde4\"><strong>System</strong> &ndash; Validates cost centre authorization</p></li></ul><hr local-id=\"0f98a208-eac4-4411-a6b2-7f608f358dfc\" /><h2 local-id=\"bc6391c8fed4\">Preconditions</h2><ul local-id=\"e1f0dc2e-a687-42ee-86c8-bd511b91ec9e\"><li local-id=\"0f904919-92a6-4304-bb49-62a5089542b6\"><p local-id=\"6ebd3aea84b4\">User is logged into the system</p></li><li local-id=\"a30ab095-d524-4d0b-b56e-c07c15db34a6\"><p local-id=\"374845dafdd3\">User has at least one cost centre assigned</p></li><li local-id=\"b90903a0-0fdf-4c3d-bbc0-827790f76773\"><p local-id=\"80d822bcf757\">Product catalog is available</p></li><li local-id=\"dc82c3a4-067a-43f5-9fa6-07ffbbad81d1\"><p local-id=\"9ed786ee8791\">Approval workflow is configured</p></li></ul><hr local-id=\"a82b53dd-1189-41b7-9019-0824847d1b43\" /><h2 local-id=\"48d02f22c8c3\">Business Rules</h2><ol start=\"1\" local-id=\"197f1cda-56bb-4fe7-9231-00ef760bf14a\"><li local-id=\"dc2d6c08-62db-4e91-85dd-f945f2235770\"><p local-id=\"acdf0453d2c5\">Default cost centre is auto-selected based on user profile.</p></li><li local-id=\"9a388491-61da-49c0-bfd2-1d2beb17b75b\"><p local-id=\"6e9aa39af083\">User can change cost centre only to assigned cost centres.</p></li><li local-id=\"c00a59e5-4e50-4954-9170-4c6c7bebed72\"><p local-id=\"b1c71f82c287\">If user selects unauthorized cost centre &rarr; show error message:</p><p local-id=\"55a078ba3dbf\">&ldquo;You are not authorized to use this cost centre.&rdquo;</p></li><li local-id=\"264576a5-dbee-4e40-a4d8-8cab5823c4b3\"><p local-id=\"4cf6316e0c7a\">Order must not proceed without valid cost centre.</p></li><li local-id=\"6fada5c4-0367-4629-b4fe-c3775bd7922f\"><p local-id=\"34ef4eb2be80\">Order amount exceeding budget &rarr; send for approval.</p></li><li local-id=\"5cf4a7c5-7604-48e3-81c5-b5d9d9822f0e\"><p local-id=\"8376006f8f94\">Approval notification sent to mapped approver.</p></li></ol><hr local-id=\"39b68680-8f3f-466a-9f40-7436454f61ca\" /><h2 local-id=\"4fca29fb9540\">Main Flow (Happy Path)</h2><ol start=\"1\" local-id=\"98da45f9-b057-43f6-814e-97ea677f7e5d\"><li local-id=\"5a206ffb-8c07-475d-9508-9afd04bcde71\"><p local-id=\"2429793d9052\">Employee logs into Order Pad.</p></li><li local-id=\"eddffa84-7ecb-4032-ad03-7072e20af1f8\"><p local-id=\"8bc601cc1c18\">Adds products to cart.</p></li><li local-id=\"d70588a3-5cfc-4de4-9af4-143332c9ae7c\"><p local-id=\"cf399b4a0d4c\">Default cost centre auto-selected.</p></li><li local-id=\"a85a9e6e-164a-400d-bc34-1cc6e58cc6c4\"><p local-id=\"bb869f3187fc\">Employee reviews and submits order.</p></li><li local-id=\"6bf8560b-f391-4997-9559-b471ca355bd5\"><p local-id=\"1fdd653a3634\">System validates cost centre.</p></li><li local-id=\"b9e77f04-a8af-4bef-9124-19a75e194310\"><p local-id=\"1e078895bce2\">Order routed to Approver.</p></li><li local-id=\"f62b7a0d-ad99-4ed8-908b-2f3ea9861199\"><p local-id=\"4dc4bfce772f\">Approver approves order.</p></li><li local-id=\"8c7469b1-b0e1-4d3c-b33f-684592be09ee\"><p local-id=\"d5cac3403662\">Order status = <strong>Approved</strong>.</p></li></ol><hr local-id=\"107b8fed-b64a-4a23-8c86-bb362af9fa2c\" /><h2 local-id=\"2fd61e94ef77\">Alternative Flow</h2><h3 local-id=\"3f4f16324459\">A1 &ndash; User Changes Cost Centre</h3><ul local-id=\"80c82a64-9217-4385-a6f6-61ccf79604b3\"><li local-id=\"a980025b-08ae-4739-8633-ca0a7a1bbd18\"><p local-id=\"c396a4b1eb85\">User selects another assigned cost centre.</p></li><li local-id=\"66c2d802-7c1d-4259-a9d2-2e76eedf3bbb\"><p local-id=\"e740d5ad624e\">System validates selection.</p></li><li local-id=\"8927c578-5486-457b-8b3a-5a539063c965\"><p local-id=\"4ab36a9008c8\">Order proceeds normally.</p></li></ul><h3 local-id=\"643576808271\">A2 &ndash; Budget Exceeded</h3><ul local-id=\"b2a434a7-6908-46a3-a174-c44993c7235c\"><li local-id=\"c5743ba1-4c64-4b94-8b61-d9929b9c3659\"><p local-id=\"95e5ff013f00\">System detects budget limit exceeded.</p></li><li local-id=\"22f2dbfe-969d-4c44-b652-3164a317582c\"><p local-id=\"677505a30800\">Order routed for higher-level approval.</p></li></ul><hr local-id=\"404f9701-99f4-45f1-8a61-958e4443a85e\" /><h2 local-id=\"ba558b44fd2a\">Failure Conditions</h2><table data-table-width=\"760\" data-layout=\"default\" ac:local-id=\"015ca212-a654-4ca9-9a59-1fb4c6b11309\"><tbody><tr ac:local-id=\"cf460dfe-d430-4aad-8fd9-afcf3c200298\"><th ac:local-id=\"2ecc87b5-5635-4bca-8988-f24e4cd1e726\"><p local-id=\"79363f0a17f4\">Scenario</p></th><th ac:local-id=\"f8a1ee8a-f8e4-478e-90a2-4e62a9878be5\"><p local-id=\"2254e5d0d7f9\">Expected Result</p></th></tr><tr ac:local-id=\"30ca5daa-d5ee-4ead-9fb8-8381732c1ac9\"><td ac:local-id=\"39982e93-3305-4e97-87ea-cedb6d78c4f2\"><p local-id=\"fab418b2bd56\">Unauthorized cost centre selected</p></td><td ac:local-id=\"b17c00e8-2d70-4da9-9d9c-682aa2b6f0bf\"><p local-id=\"28d51f1caf5f\">Show error message</p></td></tr><tr ac:local-id=\"53c84136-7b97-487e-b759-da9f71febe82\"><td ac:local-id=\"dfaba65b-24ed-4346-b32b-ba4187e89676\"><p local-id=\"45a53948c276\">No cost centre assigned</p></td><td ac:local-id=\"af802586-d6bc-41d2-9829-81ce651fe8a6\"><p local-id=\"debfea09b666\">Disable submit button</p></td></tr><tr ac:local-id=\"f5983685-e14f-4917-9bda-bb9bf77eb949\"><td ac:local-id=\"4888044d-cae5-461c-8702-8d6c730b7cc8\"><p local-id=\"4fa3aad84753\">Budget exceeded &amp; no approver configured</p></td><td ac:local-id=\"943fea3e-214e-4f38-8a70-2e3454f116d8\"><p local-id=\"cdc7ea1e7c1c\">Show system validation error</p></td></tr><tr ac:local-id=\"d27eeb93-c54e-42fe-b17c-190c030c17ef\"><td ac:local-id=\"e2955b37-e8de-4907-b9e5-305afbc107db\"><p local-id=\"5d619d075f66\">Session expired</p></td><td ac:local-id=\"17b9aa6a-ce81-4106-84f2-370068885533\"><p local-id=\"2ed617f4f2d0\">Redirect to login</p></td></tr></tbody></table><hr local-id=\"b8d5679f-043a-4918-abde-6cca0501039a\" /><h2 local-id=\"a1e508fd70a9\">Success Criteria</h2><ul local-id=\"a812de24-b54b-44c2-842d-a65fbcd72c68\"><li local-id=\"b1e3903b-c03b-42a6-b013-234bf6e77ce8\"><p local-id=\"b7c460c8ad49\">Order placed successfully</p></li><li local-id=\"05a6d7cf-fd88-4eb4-8854-c6ee1b96d21b\"><p local-id=\"8187e7ff8358\">Correct cost centre mapped to order</p></li><li local-id=\"2ed8f857-ab93-47ed-84bd-26a201c9c08f\"><p local-id=\"6655f9c1f322\">Approval workflow triggered correctly</p></li><li local-id=\"75321cf6-f966-417e-9271-08ea890fbc96\"><p local-id=\"3a4ef0f16546\">Order visible in &ldquo;My Orders&rdquo;</p></li><li local-id=\"eceb4588-e78c-43af-9d5f-2448e4d6568e\"><p local-id=\"848b6b6b0f08\">Audit log created</p></li></ul><hr local-id=\"fc93942b-bfa2-430e-869b-2b5252b273b7\" /><h2 local-id=\"e8299ae5d126\">QA Validation Checklist (For Automation)</h2><p local-id=\"9ba952288cfb\">✅ Verify default cost centre auto-population<br />✅ Verify dropdown shows only assigned cost centres<br />✅ Verify unauthorized API manipulation blocked<br />✅ Verify approval workflow triggered<br />✅ Verify error messages UI + API level<br />✅ Verify audit log entry</p>",
+      "representation": "storage",
+      "embeddedContent": [],
+      "_expandable": {
+        "content": "/rest/api/content/1099890689"
+      }
+    },
+    "_expandable": {
+      "editor": "",
+      "atlas_doc_format": "",
+      "view": "",
+      "export_view": "",
+      "styled_view": "",
+      "dynamic": "",
+      "editor2": "",
+      "anonymous_export_view": ""
+    }
+  },
+  "extensions": {
+    "position": 2689
+  },
+  "_expandable": {
+    "container": "/rest/api/space/~611b9ce0883cef0077c58492",
+    "metadata": "",
+    "restrictions": "/rest/api/content/1099890689/restriction/byOperation",
+    "history": "/rest/api/content/1099890689/history",
+    "version": "",
+    "descendants": "/rest/api/content/1099890689/descendant",
+    "space": "/rest/api/space/~611b9ce0883cef0077c58492",
+    "childTypes": "",
+    "schedulePublishInfo": "",
+    "operations": "",
+    "schedulePublishDate": "",
+    "children": "/rest/api/content/1099890689/child",
+    "ancestors": "",
+    "draftVersion": ""
+  },
+  "_links": {
+    "editui": "/pages/resumedraft.action?draftId=1099890689",
+    "webui": "/spaces/~611b9ce0883cef0077c58492/pages/1099890689/Order+Pad+Cost+Centre+Selection+and+Approval+Workflow+for+Expense+Tracking",
+    "edituiv2": "/spaces/~611b9ce0883cef0077c58492/pages/edit-v2/1099890689",
+    "context": "/wiki",
+    "self": "https://digital400.atlassian.net/wiki/rest/api/content/1099890689",
+    "tinyui": "/x/AQCPQQ",
+    "collection": "/rest/api/content",
+    "base": "https://digital400.atlassian.net/wiki"
+  }
+}

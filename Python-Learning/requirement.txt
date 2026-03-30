@@ -1,0 +1,3 @@
+User should login with valid email and password.
+If password is wrong, error message should display.
+After successful login, user should redirect to dashboard.

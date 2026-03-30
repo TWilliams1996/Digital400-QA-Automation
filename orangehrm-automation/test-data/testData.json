@@ -1,0 +1,47 @@
+{
+  "login": {
+    "username": "Admin",
+    "password": "admin123",
+    "invalidUsername": "InvalidUser",
+    "invalidPassword": "WrongPass@123"
+  },
+  "newEmployee": {
+    "firstName": "AutoTest",
+    "lastName": "Employee",
+    "userRole": "ESS",
+    "status": "Enabled",
+    "password": "AutoTest@1234"
+  },
+  "dashboard": {
+    "pageTitle": "Dashboard",
+    "sectionHeaders": [
+      "Time at Work",
+      "My Actions",
+      "Quick Launch",
+      "Buzz Latest Posts",
+      "Employees on Leave Today",
+      "Employee Distribution by Sub Unit",
+      "Employee Distribution by Location"
+    ],
+    "menuItems": [
+      "Admin",
+      "PIM",
+      "Leave",
+      "Time",
+      "Recruitment",
+      "My Info",
+      "Performance",
+      "Dashboard",
+      "Directory",
+      "Maintenance",
+      "Claim",
+      "Buzz"
+    ],
+    "accountDropdownItems": [
+      "About",
+      "Support",
+      "Change Password",
+      "Logout"
+    ]
+  }
+}

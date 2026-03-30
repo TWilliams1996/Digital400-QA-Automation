@@ -1,0 +1,15 @@
+{
+  "officePhoneNumber": "0778766789",
+  "mobileNumber": "0769878765",
+  "email": "thili@gmail.com",
+  "contactType": "",
+  "jobTitle": "QA",
+  "webLoginEmail": "thili@gmail.com",
+  "firstName": "Thilina",
+  "lastName": "Williams",
+  "accountDeleverySequence": "Q101010-001",
+  "contactSequence": "10",
+  "IsReceiveOrderAsnEmail": "true",
+  "IsReceiveOrderAckEmail": "false",
+  "IsConcentToReceivemarketingEmail": "true"
+}

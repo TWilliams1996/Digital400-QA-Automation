@@ -1,0 +1,10 @@
+{
+  "id": "123456",
+  "type": "page",
+  "title": "Cost Centre Feature",
+  "body": {
+    "storage": {
+      "value": "<p>Business logic here...</p>"
+    }
+  }
+}
